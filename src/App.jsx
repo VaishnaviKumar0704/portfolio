@@ -59,21 +59,22 @@ function App() {
       title: "Game Development Hub",
       desc: "Built an interactive web-based gaming platform with multiple mini-games, real-time controls, smooth UI, and scalable structure.",
       tech: ["React.js", "JavaScript", "CSS"],
+      link: "https://pixel-realm-x.vercel.app/",
     },
     {
       title: "Speech Emotion Recognition",
-      desc: "Built a deep learning model to classify emotions from audio by converting audio into spectrograms and training a CNN model.",
+      desc: "Built a deep learning model to classify emotions from audio using spectrograms and CNN.",
       tech: ["Python", "PyTorch", "Librosa"],
     },
     {
       title: "Landmark Detection System",
-      desc: "Developed an image classification model using VGG19 to classify 1000+ landmarks from a large dataset.",
+      desc: "Developed an image classification model using VGG19 architecture.",
       tech: ["Python", "Keras", "OpenCV"],
     },
     {
       title: "AI Fashion Recommendation System",
-      desc: "Built an image-based recommendation system using ResNet embeddings and Annoy for fast similarity search.",
-      tech: ["Python", "PyTorch", "Annoy"],
+      desc: "Built an image-based recommendation system using deep learning embeddings.",
+      tech: ["Python", "PyTorch"],
     },
   ];
 
@@ -84,6 +85,7 @@ function App() {
         style={{ left: `${cursor.x}px`, top: `${cursor.y}px` }}
       />
 
+      {/* NAVBAR */}
       <nav className="navbar">
         <div className="logo">VK</div>
 
@@ -95,53 +97,32 @@ function App() {
         </div>
 
         <div className="socials">
-          <a
-            href="https://www.linkedin.com/in/vaishnavi-kumar-19785530b/"
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a href="https://www.linkedin.com/in/vaishnavi-kumar-19785530b/" target="_blank" rel="noreferrer">
             <FaLinkedin />
           </a>
-          <a
-            href="https://github.com/VaishnaviKumar0704"
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a href="https://github.com/VaishnaviKumar0704" target="_blank" rel="noreferrer">
             <FaGithub />
           </a>
-          <a
-            href="https://www.instagram.com/shut_up_vaishh/"
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a href="https://www.instagram.com/shut_up_vaishh/" target="_blank" rel="noreferrer">
             <FaInstagram />
           </a>
         </div>
       </nav>
 
+      {/* HERO */}
       <section id="home" className="hero section">
         <div className="hero-text">
           <p className="small-text">Software Development & AI/ML Enthusiast</p>
+
           <h1>Vaishnavi Kumar</h1>
 
           <p className="bio">
-            I’m a B.Tech CSE student at KIIT University with a strong focus on
-            software development and AI/ML. I enjoy building practical,
-            scalable applications and working on real-world problems using data
-            and machine learning.
+            I’m a B.Tech CSE student at KIIT University with a strong focus on software development and AI/ML. I enjoy building practical, scalable applications.
           </p>
 
           <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
-              View Projects
-            </a>
-            <a
-              href="/VAISHNAVI_UTTAM_KUMAR.pdf"
-              download
-              className="secondary-btn"
-            >
-              Download Resume
-            </a>
+            <a href="#projects" className="primary-btn">View Projects</a>
+            <a href="/VAISHNAVI_UTTAM_KUMAR.pdf" download className="secondary-btn">Download Resume</a>
           </div>
         </div>
 
@@ -150,7 +131,8 @@ function App() {
         </div>
       </section>
 
-      <section id="skills" className="section skills-section">
+      {/* SKILLS */}
+      <section id="skills" className="section">
         <h2 className="section-title">Technical Skills</h2>
 
         <div className="skills-grid">
@@ -161,6 +143,7 @@ function App() {
                   <span key={i}>{icon}</span>
                 ))}
               </div>
+
               <h3>{skill.title}</h3>
               <p>{skill.text}</p>
             </div>
@@ -168,7 +151,8 @@ function App() {
         </div>
       </section>
 
-      <section id="projects" className="section projects-section">
+      {/* PROJECTS */}
+      <section id="projects" className="section">
         <h2 className="section-title">Projects</h2>
 
         <div className="projects-list">
@@ -185,46 +169,36 @@ function App() {
                     <span key={i}>{item}</span>
                   ))}
                 </div>
+
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-btn"
+                  >
+                    Live Project →
+                  </a>
+                )}
               </div>
             </div>
           ))}
         </div>
       </section>
 
+      {/* CONTACT */}
       <section id="contact" className="section contact-section">
         <h2 className="section-title">Get In Touch</h2>
 
         <p className="contact-text">
-          I’m currently open to internship opportunities in software engineering
-          and AI/ML. If you’re building something interesting or think I could
-          be a good fit for your team, I’d love to connect.
+          I’m currently open to internship opportunities in software engineering and AI/ML.
         </p>
 
         <div className="contact-icons">
-          <a
-            href="https://www.linkedin.com/in/vaishnavi-kumar-19785530b/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaLinkedin />
-          </a>
-          <a
-            href="https://github.com/VaishnaviKumar0704"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaGithub />
-          </a>
-          <a
-            href="https://www.instagram.com/shut_up_vaishh/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <FaInstagram />
-          </a>
+          <a href="https://www.linkedin.com/in/vaishnavi-kumar-19785530b/" target="_blank"><FaLinkedin /></a>
+          <a href="https://github.com/VaishnaviKumar0704" target="_blank"><FaGithub /></a>
+          <a href="https://www.instagram.com/shut_up_vaishh/" target="_blank"><FaInstagram /></a>
         </div>
-
-        <p className="footer">© 2026 Vaishnavi Kumar</p>
       </section>
     </div>
   );
