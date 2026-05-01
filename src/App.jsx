@@ -66,7 +66,8 @@ function App() {
     title: "LLM-based Support Chatbot",
     desc: "Developed an AI chatbot for FAQs, user queries, context-aware responses, and support workflow automation.",
     tech: ["Python", "OpenAI API", "LangChain"],
-    github: "https://vaishnavi-kumar.vercel.app/",
+    live: "https://lunaflowbot.streamlit.app/",
+    github: "https://github.com/VaishnaviKumar0704/ai-chatbot",
   },
   {
     title: "Intelligent Document QA System",
